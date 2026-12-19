@@ -1,5 +1,28 @@
-.*.swp
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials
+.aws/
+kubeconfig
+config
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+
+# Kubernetes
+secrets.yaml
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
 .DS_Store
-*-private.*
-vendor/
-Gopkg.lock
